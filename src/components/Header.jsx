@@ -8,8 +8,8 @@ export const Header = () => {
           <p className="text-blue-600 text-xl font-bold cursor-pointer">📒 RAG Notes</p>
         </Link>
         <ul className="text-gray-700 flex items-center gap-4">
-          <li className="hover:text-blue-600 cursor-pointer"><Link to ="ligin">Login</Link></li>
-          <li className="hover:text-blue-600 cursor-pointer">Signup</li>
+          <li className="hover:text-blue-600 cursor-pointer"><Link to ="login">Login</Link></li>
+          <li className="hover:text-blue-600 cursor-pointer"><Link to ="signup">Signup</Link></li>
         </ul>
       </nav>
     </div>
