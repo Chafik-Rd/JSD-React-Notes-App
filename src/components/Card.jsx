@@ -1,6 +1,6 @@
-export const Card = ({ children }) => {
+export const Card = ({ children,className }) => {
   return (
-    <div className="max-w-96 w-full bg-white p-8 rounded-lg shadow-lg">
+    <div className={`w-full bg-white p-8 rounded-lg shadow-lg ${className}`}>
       {children}
     </div>
   );
